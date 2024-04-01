@@ -1,1 +1,1 @@
-Welcome to the c_rcnf wiki!
+Welcome to our documentation. You can start by reading the [basic ](https://github.com/risknu/c_rcnf/wiki/Basic) or the [language standard](https://github.com/risknu/c_rcnf/wiki/Lang-Standard) page.
