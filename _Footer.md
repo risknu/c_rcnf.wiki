@@ -1,0 +1,1 @@
+Copyright © 2024 Mak AKA risknu. This wiki is licensed under the Apache License 2.0. See the [LICENSE](https://www.apache.org/licenses/LICENSE-2.0) file for details.
